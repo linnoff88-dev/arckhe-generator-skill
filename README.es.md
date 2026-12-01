@@ -6,7 +6,7 @@
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-generator-skill/
 
 Dos versiones de la skill `/generate`: un comando para que el agente genere imágenes y
 videos bajo demanda, elija la ruta de menor costo, controle el gasto y guarde
