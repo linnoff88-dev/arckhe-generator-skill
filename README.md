@@ -1,4 +1,4 @@
-[![arckhe-generator-skill — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-generator-skill/)
+[![arckhe-generator-skill — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-generator-skill/guia/index.html)
 
 # generator-skill
 
