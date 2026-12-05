@@ -16,7 +16,7 @@ determinístico, custo zero. **É a rota padrêo de vídeo neste setup.**
 
 Praticamente todo "faz um vídeo disso" que nasce de imagem parada: push-in,
 travelling, ken burns com profundidade real, transiçêo entre planos, look de
-cARCKHÉ, trailer com narraçêo e trilha. O resultado é mais controlável que
+cinema, trailer com narraçêo e trilha. O resultado é mais controlável que
 vídeo generativo — você escolhe o movimento em vez de torcer para o modelo
 acertar.
 

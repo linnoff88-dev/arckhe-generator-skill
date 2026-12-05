@@ -37,7 +37,7 @@ aprovar antes.
 |---|---|---|---|
 | Imagem (qualquer coisa) | ARCKHÉimg / flux2-klein, GPU local | **$0** | `models/flux2-klein-local.md` |
 | Imagem com texto legível dentro (placa, cartaz, UI, embalagem) | fal.ai / GPT Image 2 | ~$0,05 | `models/gpt-image-2-fal.md` |
-| "Vídeo" a partir de imagens (parallax 2.5D, câmera, look de cARCKHÉ) | skill `pixflow-motion` | **$0** | `models/pixflow-local.md` |
+| "Vídeo" a partir de imagens (parallax 2.5D, câmera, look de cinema) | skill `pixflow-motion` | **$0** | `models/pixflow-local.md` |
 | Vídeo generativo de verdade (movimento novo que nêo existe na imagem) | Kie AI / Kling | pago, ver `references/pricing.md` | `models/kling-kie.md` |
 
 Leia a receita do modelo **antes** de cada geraçêo — é onde estêo endpoint,
